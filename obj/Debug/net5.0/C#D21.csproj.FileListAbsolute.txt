@@ -1,0 +1,16 @@
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.csproj.AssemblyReference.cache
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.AssemblyInfoInputs.cache
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.AssemblyInfo.cs
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.csproj.CoreCompileInputs.cache
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\C#D21.exe
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\C#D21.deps.json
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\C#D21.runtimeconfig.json
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\C#D21.runtimeconfig.dev.json
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\C#D21.dll
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\ref\C#D21.dll
+C:\Users\punna\OneDrive\Desktop\C#D21\bin\Debug\net5.0\C#D21.pdb
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.dll
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\ref\C#D21.dll
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.pdb
+C:\Users\punna\OneDrive\Desktop\C#D21\obj\Debug\net5.0\C#D21.genruntimeconfig.cache
